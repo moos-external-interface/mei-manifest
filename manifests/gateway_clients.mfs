@@ -1,0 +1,19 @@
+//==============================================================
+// Manifest: gateway_clients
+//==============================================================
+module   = gateway_clients
+type     = Library
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+group    = MEI Gateway, MOOS External Interface
+thumb    = Python and C++ client libraries and reference clients for MEI: Gateway.
+borndate = 261001
+doc_url  = https://github.com/moos-external-interface/gateway_clients
+distro   = gateway_clients
+download = https://github.com/moos-external-interface/gateway_clients
+license  = Contact MIT TLO (tlo@mit.edu)
+depends  = lib_gateway_protobuf
+synopsis = Lets Python and C++ programs that are not ROS 2 read and write
+           MOOS variables through iMOOSGateway. Includes reference
+           clients and a wire protocol document.

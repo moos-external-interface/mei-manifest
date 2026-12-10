@@ -1,0 +1,18 @@
+//==============================================================
+// Group manifest: MEI Gateway
+//==============================================================
+module   = MEI Gateway
+type     = group
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+distro   = moos-ivp-gateway
+download = https://github.com/moos-external-interface/moos-ivp-gateway
+license  = Contact MIT TLO (tlo@mit.edu)
+synopsis = MEI: Gateway shares MOOS variables with ROS 2 and other
+           non-MOOS programs over TCP using Protocol Buffers. It holds
+           iMOOSGateway, iMOOSClient, a ROS 2 client (protobuf_client)
+           and Python and C++ client libraries (gateway_clients). Wire
+           protocol v1.0.0 is frozen. Tested on ROS 2 Humble and Jazzy.
+group    = MEI Gateway, MOOS External Interface
+doc_url  = https://github.com/moos-external-interface/moos-ivp-gateway

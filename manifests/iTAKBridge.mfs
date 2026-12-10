@@ -1,0 +1,24 @@
+//==============================================================
+// Manifest: iTAKBridge
+//==============================================================
+module   = iTAKBridge
+type     = MOOS App
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+group    = MEI TAK, MOOS External Interface
+thumb    = Connects a MOOS vehicle to a TAK Server using Cursor on Target (CoT).
+borndate = 260426
+doc_url  = https://github.com/moos-external-interface/moos-ivp-tak/tree/main/src/iTAKBridge
+distro   = moos-ivp-tak
+download = https://github.com/moos-external-interface/moos-ivp-tak
+license  = Contact MIT TLO (tlo@mit.edu)
+depends  = lib_MOOS, lib_mbutil, lib_apputil, lib_geometry, lib_tak_protobuf,
+           lib_posix_comms, MOOSGeodesy
+synopsis = iTAKBridge publishes the vehicle's position and health as CoT
+           events. It turns what operators send from ATAK or WebTAK into
+           MOOS variables: go-to points, routes, survey regions, Deploy
+           and Stop, joystick control and generic event posts. Contacts
+           from TAK are posted as NODE_REPORTs. Connects by anonymous TCP
+           for outbound-only use, or by mutual TLS for two-way traffic.
+           The joystick has a deadman timer.

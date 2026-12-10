@@ -1,0 +1,16 @@
+//==============================================================
+// Manifest: lib_tak_protobuf
+//==============================================================
+module   = lib_tak_protobuf
+type     = Library
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+group    = MEI TAK, MOOS External Interface
+thumb    = Protocol Buffer definitions for TAK messages used by iTAKBridge.
+borndate = 260430
+doc_url  = https://github.com/moos-external-interface/moos-ivp-tak
+distro   = moos-ivp-tak
+license  = Contact MIT TLO (tlo@mit.edu)
+synopsis = Generated C++ classes for the TAK protobuf messages that
+           iTAKBridge sends and receives.

@@ -1,0 +1,19 @@
+//==============================================================
+// Manifest: UMVTool
+//==============================================================
+module   = UMVTool
+type     = ATAK Plugin
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+group    = MEI TAK, MOOS External Interface
+thumb    = ATAK plugin that shows MOOS vehicle health and sends deploy and stop commands.
+borndate = 260731
+doc_url  = https://github.com/moos-external-interface/atak-plugins/tree/main/UMVTool
+distro   = atak-plugins
+download = https://github.com/moos-external-interface/atak-plugins
+license  = Contact MIT TLO (tlo@mit.edu)
+depends  = ATAK-CIV-SDK
+synopsis = An optional plugin for ATAK. It shows each vehicle's health
+           and sends deploy and stop commands to iTAKBridge from inside
+           ATAK. Built against the ATAK-CIV 5.5.1.8 SDK.

@@ -1,0 +1,21 @@
+//==============================================================
+// Group manifest: MOOS External Interface (organization)
+//==============================================================
+module   = MOOS External Interface
+type     = group
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+synopsis = The MOOS External Interface (MEI) is a suite of small, focused
+  bridges that connect MOOS-IvP autonomy to everything outside the
+  MOOSDB: ROS 2, MAVLink autopilots, command-and-control systems, TAK,
+  DDS/UMAA and AI agents. The MOOSDB is the contract between packages,
+  so they run alone or together and do not depend on each other's code.
+  Commanding is opt-in or allowlisted in every package. Developed at the
+  MIT Department of Mechanical Engineering, Marine Autonomy Lab and AUV
+  Lab. Licensing is through the MIT Technology Licensing Office.
+
+group    = MOOS External Interface
+doc_url  = https://github.com/moos-external-interface
+distro   = https://github.com/moos-external-interface
+license  = Contact MIT TLO (tlo@mit.edu)

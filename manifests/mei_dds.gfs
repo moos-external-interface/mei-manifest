@@ -1,0 +1,16 @@
+//==============================================================
+// Group manifest: MEI DDS
+//==============================================================
+module   = MEI DDS
+type     = group
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+distro   = moos-ivp-dds
+download = https://github.com/moos-external-interface/moos-ivp-dds
+license  = Contact MIT TLO (tlo@mit.edu)
+synopsis = MEI: DDS translates between DDS and MOOS so a MOOS-IvP vehicle
+           can take part in a DDS-based system. The first profile is
+           UMAA. This package is in early development.
+group    = MEI DDS, MOOS External Interface
+doc_url  = https://github.com/moos-external-interface/moos-ivp-dds

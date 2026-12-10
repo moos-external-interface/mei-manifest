@@ -1,0 +1,17 @@
+//==============================================================
+// Manifest: lib_c2_protobuf
+//==============================================================
+module   = lib_c2_protobuf
+type     = Library
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+group    = MEI API, MOOS External Interface
+thumb    = Protocol Buffer wire contract (c2gateway.v1.Envelope) for MEI: API.
+borndate = 260923
+doc_url  = https://github.com/moos-external-interface/moos-ivp-api
+distro   = moos-ivp-api
+license  = Contact MIT TLO (tlo@mit.edu)
+synopsis = Generated C++ classes from c2_gateway.proto. This is the wire
+           contract between iC2Gateway and every C2 client, including
+           MEI: Agent's c2agent.

@@ -1,0 +1,25 @@
+//==============================================================
+// Manifest: c2agent
+//==============================================================
+module   = c2agent
+type     = Command Line Utility
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+group    = MEI Agent, MOOS External Interface
+thumb    = LLM assistant for C2 operators that proposes commands through MEI: API, sent only after confirmation.
+borndate = 261123
+doc_url  = https://github.com/moos-external-interface/moos-ivp-agent/tree/main/c2agent
+distro   = moos-ivp-agent
+download = https://github.com/moos-external-interface/moos-ivp-agent
+license  = Contact MIT TLO (tlo@mit.edu)
+depends  = agent_core, lib_c2_protobuf, PyYAML
+synopsis = c2agent watches each vehicle's iC2Gateway as an observer. As
+           an observer it cannot command and does not affect lost-link.
+           It offers its tools over MCP to AI clients such as Claude
+           Code and Codex, or to the chat pane in MEI: API's web C2.
+           Every action (stop, hold, return, goto, traverse, loiter,
+           station-keep, convoy, geofence) becomes a proposal that an
+           operator must confirm. The command then carries that
+           operator's id. It knows which vehicles work as a team and
+           warns before a command would break a team task.

@@ -1,0 +1,18 @@
+//==============================================================
+// Group manifest: MEI API
+//==============================================================
+module   = MEI API
+type     = group
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+distro   = moos-ivp-api
+download = https://github.com/moos-external-interface/moos-ivp-api
+license  = Contact MIT TLO (tlo@mit.edu)
+synopsis = MEI: API is a vendor-neutral command-and-control (C2)
+           interface to a MOOS vehicle. Telemetry goes out and validated
+           commands come in, as length-prefixed Protocol Buffers over
+           TCP. Includes iC2Gateway, its protobuf and framing libraries,
+           and a reference web C2 client.
+group    = MEI API, MOOS External Interface
+doc_url  = https://github.com/moos-external-interface/moos-ivp-api

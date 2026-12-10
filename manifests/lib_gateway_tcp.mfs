@@ -1,0 +1,20 @@
+//==============================================================
+// Manifest: lib_gateway_tcp
+//==============================================================
+module   = lib_gateway_tcp
+type     = Library
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+group    = MEI Gateway, MOOS External Interface
+thumb    = Boost.Asio TCP client and server for length-delimited Protocol Buffer messages.
+borndate = 260304
+doc_url  = https://github.com/moos-external-interface/lib_gateway_tcp
+distro   = lib_gateway_tcp
+download = https://github.com/moos-external-interface/lib_gateway_tcp
+license  = Contact MIT TLO (tlo@mit.edu); session code derived from GobySoft NETSIM
+synopsis = The transport under MEI: Gateway, used on both sides: by
+           iMOOSGateway and iMOOSClient on the MOOS side, and by
+           protobuf_client on the ROS 2 side. Versioned in its own
+           repository and bundled as a pinned copy into the Gateway
+           apps and the ROS 2 client.

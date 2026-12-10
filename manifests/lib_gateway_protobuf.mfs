@@ -1,0 +1,17 @@
+//==============================================================
+// Manifest: lib_gateway_protobuf
+//==============================================================
+module   = lib_gateway_protobuf
+type     = Library
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+group    = MEI Gateway, MOOS External Interface
+thumb    = Protocol Buffer message definitions for the MEI: Gateway wire protocol.
+borndate = 221129
+doc_url  = https://github.com/moos-external-interface/moos-ivp-gateway
+distro   = moos-ivp-gateway
+license  = Contact MIT TLO (tlo@mit.edu)
+synopsis = Generated C++ classes for the Gateway wire protocol (v1.0.0,
+           frozen). Used by iMOOSGateway and iMOOSClient on the MOOS side
+           and by protobuf_client and gateway_clients on the client side.

@@ -1,0 +1,23 @@
+//==============================================================
+// Manifest: pDDSBridge
+//==============================================================
+module   = pDDSBridge
+type     = MOOS App
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+group    = MEI DDS, MOOS External Interface
+thumb    = Bridges the MOOSDB and DDS, starting with UMAA MO and SA ICD v6.0 messages.
+borndate = 260716
+doc_url  = https://github.com/moos-external-interface/moos-ivp-dds/tree/main/src/pDDSBridge
+distro   = moos-ivp-dds
+download = https://github.com/moos-external-interface/moos-ivp-dds
+license  = Contact MIT TLO (tlo@mit.edu)
+depends  = lib_MOOS, lib_mbutil, lib_apputil, fastdds, fastcdr
+synopsis = pDDSBridge maps UMAA MO ICD v6.0 and SA ICD v6.0 messages onto
+           MOOS variables: global vector control with the full command
+           state machine, plus pose and speed reports. A generic
+           DDS-to-MOOS engine is kept separate from a thin UMAA overlay,
+           so other DDS profiles can reuse it. One binary runs either
+           side of a link, set by ROLE: SERVICE_CONSUMER (autonomy side)
+           or SERVICE_PROVIDER (vehicle side). Runs on Fast DDS today.

@@ -1,0 +1,17 @@
+//==============================================================
+// Manifest: agent_core
+//==============================================================
+module   = agent_core
+type     = Library
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+group    = MEI Agent, MOOS External Interface
+thumb    = Shared Python agent loop, model providers, tools and audit log for pAgent and c2agent.
+borndate = 261123
+doc_url  = https://github.com/moos-external-interface/moos-ivp-agent
+distro   = moos-ivp-agent
+license  = Contact MIT TLO (tlo@mit.edu)
+synopsis = Provider-neutral agent loop used by pAgent and c2agent. Supports
+           Anthropic, OpenAI-compatible and Ollama providers, and keeps
+           an audit log.

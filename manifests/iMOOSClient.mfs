@@ -1,0 +1,20 @@
+//==============================================================
+// Manifest: iMOOSClient
+//==============================================================
+module   = iMOOSClient
+type     = MOOS App
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+group    = MEI Gateway, MOOS External Interface
+thumb    = TCP client that connects a vehicle's MOOSDB out to a central Gateway server.
+borndate = 250319
+doc_url  = https://github.com/moos-external-interface/moos-ivp-gateway
+distro   = moos-ivp-gateway
+download = https://github.com/moos-external-interface/moos-ivp-gateway
+license  = Contact MIT TLO (tlo@mit.edu)
+depends  = lib_MOOS, lib_mbutil, lib_apputil, lib_gateway_tcp, lib_gateway_protobuf
+synopsis = iMOOSClient works like iMOOSGateway in reverse. The vehicle
+           connects out to a central server instead of listening for
+           clients. Use it when the vehicle sits behind NAT or a
+           firewall. It uses the same Protocol Buffer messages.

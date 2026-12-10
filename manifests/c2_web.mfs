@@ -1,0 +1,20 @@
+//==============================================================
+// Manifest: c2_web
+//==============================================================
+module   = c2_web
+type     = GUI Utility
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+group    = MEI API, MOOS External Interface
+thumb    = Reference web C2 client for MEI: API, with a map, command tools and an agent chat pane.
+borndate = 261028
+doc_url  = https://github.com/moos-external-interface/moos-ivp-api/tree/main/clients/c2_web
+distro   = moos-ivp-api
+download = https://github.com/moos-external-interface/moos-ivp-api
+license  = Contact MIT TLO (tlo@mit.edu)
+depends  = lib_c2_protobuf
+synopsis = A Python server and browser client that connects to one or
+           more iC2Gateway instances. It shows vehicles on a map and
+           sends commands. It also hosts the chat pane used by
+           MEI: Agent's c2agent.

@@ -1,0 +1,27 @@
+//==============================================================
+// Manifest: pAgent
+//==============================================================
+module   = pAgent
+type     = MOOS App
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+group    = MEI Agent, MOOS External Interface
+thumb    = Vehicle and fleet monitor with deterministic alert rules and optional LLM summaries.
+borndate = 261123
+doc_url  = https://github.com/moos-external-interface/moos-ivp-agent/tree/main/src/pAgent
+distro   = moos-ivp-agent
+download = https://github.com/moos-external-interface/moos-ivp-agent
+license  = Contact MIT TLO (tlo@mit.edu)
+depends  = agent_core, pymoos2, PyYAML
+synopsis = pAgent's alert rules (for example "helm not driving while
+           deployed" or "navigation stale") run every Iterate() with no
+           model and no network, so it works onboard through a lost
+           link. With a model it also posts a one-line status summary
+           and answers operator questions (AGENT_QUERY) for one vehicle
+           or a whole fleet. The model runs off the MOOS thread, so
+           Iterate() never blocks. AGENT_ENABLE=false stops it at once.
+           It is read-only by default. An opt-in write mode may post a
+           rate-limited allowlist of mission-level variables.
+           DESIRED_*, arm, disarm and mode variables can never be
+           allowlisted.

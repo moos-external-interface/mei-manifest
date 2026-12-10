@@ -1,0 +1,16 @@
+//==============================================================
+// Manifest: lib_c2_framing
+//==============================================================
+module   = lib_c2_framing
+type     = Library
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+group    = MEI API, MOOS External Interface
+thumb    = Length-prefixed message framing for the MEI: API TCP stream.
+borndate = 260923
+doc_url  = https://github.com/moos-external-interface/moos-ivp-api
+distro   = moos-ivp-api
+license  = Contact MIT TLO (tlo@mit.edu)
+synopsis = Splits the TCP byte stream into whole protobuf messages and
+           adds length prefixes to outgoing messages.
