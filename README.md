@@ -10,13 +10,13 @@ moos-ivp.org software pages. The format follows *Overview of Manifests*
 manifests/
 ├── mei.gfs                 organization group: MOOS External Interface
 ├── mei_<package>.gfs       one group manifest per MEI package (6)
-├── <module>.mfs            one manifest per app or library (19)
+├── <module>.mfs            one manifest per app or library (18)
 └── mei.loc                 lines-of-code stats (sloccount)
 ```
 
 | Group (`.gfs`) | Modules (`.mfs`) |
 |---|---|
-| `mei_gateway.gfs` | iMOOSGateway, iMOOSClient, lib_gateway_protobuf, protobuf_client, gateway_clients, lib_gateway_tcp |
+| `mei_gateway.gfs` | iMOOSGateway, iMOOSClient, lib_gateway_protobuf, gateway_clients, lib_gateway_tcp |
 | `mei_mavlink.gfs` | iMavlinkBridge |
 | `mei_api.gfs` | iC2Gateway, lib_c2_protobuf, lib_c2_framing, c2_web, lib_posix_comms |
 | `mei_tak.gfs` | iTAKBridge, lib_tak_protobuf, UMVTool, lib_posix_comms |
@@ -31,7 +31,7 @@ From a MOOS-IvP install, including the MOOS-IvP manifests so its libraries
 ```bash
 cd manifests
 manifest_test *.mfs *.gfs *.loc ~/moos-ivp/manifests/*.mfs --all \
-  --ignore_libs=MOOSGeodesy:fastdds:fastcdr:rclcpp:pymoos2:PyYAML:ATAK-CIV-SDK
+  --ignore_libs=MOOSGeodesy:fastdds:fastcdr:pymoos2:PyYAML:ATAK-CIV-SDK
 ```
 
 ## Updating

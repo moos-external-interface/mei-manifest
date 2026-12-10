@@ -11,8 +11,12 @@ download = https://github.com/moos-external-interface/moos-ivp-gateway
 license  = Contact MIT TLO (tlo@mit.edu)
 synopsis = MEI: Gateway shares MOOS variables with ROS 2 and other
            non-MOOS programs over TCP using Protocol Buffers. It holds
-           iMOOSGateway, iMOOSClient, a ROS 2 client (protobuf_client)
-           and Python and C++ client libraries (gateway_clients). Wire
-           protocol v1.0.0 is frozen. Tested on ROS 2 Humble and Jazzy.
+           iMOOSGateway, iMOOSClient, and Python and C++ client libraries
+           (gateway_clients). Wire protocol v1.0.0 is frozen.
+           ROS 2 users connect through protobuf_client, the Gateway's
+           ROS 2 package. It turns MOOS variables into ROS 2 topics and
+           back, with message types in protobuf_client_interfaces.
+           Tested on ROS 2 Humble and Jazzy. Source:
+           https://github.com/moos-external-interface/protobuf_client
 group    = MEI Gateway, MOOS External Interface
 doc_url  = https://github.com/moos-external-interface/moos-ivp-gateway

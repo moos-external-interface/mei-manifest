@@ -3,7 +3,6 @@
 module=iMOOSGateway, loc=579, foc=5, wkyrs=0.11
 module=iMOOSClient, loc=542, foc=5, wkyrs=0.11
 module=lib_gateway_protobuf, loc=27, foc=1, wkyrs=0.00
-module=protobuf_client, loc=1130, foc=15, wkyrs=0.23
 module=gateway_clients, loc=460, foc=9, wkyrs=0.09
 module=iMavlinkBridge, loc=1569, foc=6, wkyrs=0.32
 module=iC2Gateway, loc=8810, foc=38, wkyrs=1.96

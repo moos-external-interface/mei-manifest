@@ -2,7 +2,7 @@
 // Manifest: UMVTool
 //==============================================================
 module   = UMVTool
-type     = ATAK Plugin
+type     = GUI Utility
 author   = Michael DeFilippo
 contact  = mikedef@mit.edu
 org      = MIT Marine Autonomy Lab, MIT AUV Lab
