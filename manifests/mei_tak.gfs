@@ -1,0 +1,16 @@
+//==============================================================
+// Group manifest: MEI TAK
+//==============================================================
+module   = MEI TAK
+type     = group
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+distro   = moos-ivp-tak
+download = https://github.com/moos-external-interface/moos-ivp-tak
+license  = Contact MIT TLO (tlo@mit.edu)
+synopsis = MEI: TAK puts MOOS vehicles on a TAK map (ATAK, WebTAK) and
+           accepts waypoints and routes from TAK users. Includes the
+           vehicle-side iTAKBridge and the optional UMVTool ATAK plugin.
+group    = MEI TAK, MOOS External Interface
+doc_url  = https://github.com/moos-external-interface/moos-ivp-tak

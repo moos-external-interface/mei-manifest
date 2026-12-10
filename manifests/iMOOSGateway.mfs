@@ -1,0 +1,21 @@
+//==============================================================
+// Manifest: iMOOSGateway
+//==============================================================
+module   = iMOOSGateway
+type     = MOOS App
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+group    = MEI Gateway, MOOS External Interface
+thumb    = TCP server that shares MOOS variables with external clients using Protocol Buffers.
+borndate = 221129
+doc_url  = https://github.com/moos-external-interface/moos-ivp-gateway
+distro   = moos-ivp-gateway
+download = https://github.com/moos-external-interface/moos-ivp-gateway
+license  = Contact MIT TLO (tlo@mit.edu)
+depends  = lib_MOOS, lib_mbutil, lib_apputil, lib_gateway_tcp, lib_gateway_protobuf
+synopsis = iMOOSGateway is a TCP server on the vehicle. It forwards the
+           MOOS variables you list to connected clients and posts the
+           variables they send back into the MOOSDB. Forward and block
+           lists control what crosses, and heartbeats show link health.
+           Messages are length-delimited Protocol Buffers.

@@ -1,0 +1,25 @@
+//==============================================================
+// Manifest: iC2Gateway
+//==============================================================
+module   = iC2Gateway
+type     = MOOS App
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+group    = MEI API, MOOS External Interface
+thumb    = C2 interface for a MOOS vehicle: telemetry out, allowlisted commands in, over TCP/protobuf.
+borndate = 260923
+doc_url  = https://github.com/moos-external-interface/moos-ivp-api/tree/main/src/iC2Gateway
+distro   = moos-ivp-api
+download = https://github.com/moos-external-interface/moos-ivp-api
+license  = Contact MIT TLO (tlo@mit.edu)
+depends  = lib_MOOS, lib_mbutil, lib_apputil, lib_c2_protobuf, lib_c2_framing,
+           lib_posix_comms, MOOSGeodesy
+synopsis = iC2Gateway sends capabilities, navigation state, health,
+           alerts and command status to an external C2. It accepts stop,
+           goto, traverse, loiter, station-keep, convoy, hold, geofence
+           and operator commands. Each command is checked against a
+           per-vehicle allowlist that denies by default. Also supports
+           contact and obstacle injection, a configurable lost-link
+           action, and arm, disarm and mode requests. Design rule: the
+           C2 enables, MOOS decides.

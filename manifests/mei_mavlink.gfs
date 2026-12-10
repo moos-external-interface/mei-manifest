@@ -1,0 +1,16 @@
+//==============================================================
+// Group manifest: MEI MAVLink
+//==============================================================
+module   = MEI MAVLink
+type     = group
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+distro   = moos-ivp-mavlink
+download = https://github.com/moos-external-interface/moos-ivp-mavlink
+license  = Contact MIT TLO (tlo@mit.edu)
+synopsis = MEI: MAVLink makes MOOS-IvP the backseat driver for any
+           MAVLink autopilot (ArduPilot, PX4). The autopilot keeps
+           low-level stabilization and navigation authority.
+group    = MEI MAVLink, MOOS External Interface
+doc_url  = https://github.com/moos-external-interface/moos-ivp-mavlink

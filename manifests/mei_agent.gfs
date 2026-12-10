@@ -1,0 +1,19 @@
+//==============================================================
+// Group manifest: MEI Agent
+//==============================================================
+module   = MEI Agent
+type     = group
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+distro   = moos-ivp-agent
+download = https://github.com/moos-external-interface/moos-ivp-agent
+license  = Contact MIT TLO (tlo@mit.edu)
+synopsis = MEI: Agent provides AI agents for MOOS-IvP. pAgent monitors
+           vehicles through the MOOSDB and also runs with no model at
+           all. c2agent helps a C2 operator command vehicles through
+           MEI: API, and every command needs operator confirmation.
+           Supported models: Claude, OpenAI, or local open models
+           through Ollama.
+group    = MEI Agent, MOOS External Interface
+doc_url  = https://github.com/moos-external-interface/moos-ivp-agent

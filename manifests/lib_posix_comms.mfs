@@ -1,0 +1,21 @@
+//==============================================================
+// Manifest: lib_posix_comms
+//==============================================================
+module   = lib_posix_comms
+type     = Library
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+group    = MEI API, MEI TAK, MOOS External Interface
+thumb    = Non-blocking POSIX socket classes (TCP, TLS, UDP multicast) for the MOOS Iterate() loop.
+borndate = 261021
+doc_url  = https://github.com/moos-external-interface/lib_posix_comms
+distro   = lib_posix_comms
+download = https://github.com/moos-external-interface/lib_posix_comms
+license  = Contact MIT TLO (tlo@mit.edu)
+synopsis = Small socket classes for use inside a MOOS Iterate() loop: a
+           TCP client and server, a TLS client with certificate
+           authentication, and a UDP multicast receiver. No threads, no
+           callbacks, no exceptions. The caller owns the loop. Versioned
+           in its own repository and bundled as a pinned copy into
+           MEI: API and MEI: TAK.

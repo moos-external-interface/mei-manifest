@@ -1,0 +1,23 @@
+//==============================================================
+// Manifest: iMavlinkBridge
+//==============================================================
+module   = iMavlinkBridge
+type     = MOOS App
+author   = Michael DeFilippo
+contact  = mikedef@mit.edu
+org      = MIT Marine Autonomy Lab, MIT AUV Lab
+group    = MEI MAVLink, MOOS External Interface
+thumb    = Backseat interface between the IvP Helm and a MAVLink autopilot (ArduPilot, PX4).
+borndate = 260418
+doc_url  = https://github.com/moos-external-interface/moos-ivp-mavlink/tree/main/src/iMavlinkBridge
+distro   = moos-ivp-mavlink
+download = https://github.com/moos-external-interface/moos-ivp-mavlink
+license  = Contact MIT TLO (tlo@mit.edu)
+depends  = lib_MOOS, lib_mbutil, lib_apputil, lib_geometry, MOOSGeodesy
+synopsis = iMavlinkBridge publishes autopilot telemetry as the standard
+           NAV_* variables. It turns the helm's DESIRED_HEADING and
+           DESIRED_SPEED into MAVLink guided-mode commands over UDP.
+           Commanding is off by default. Arming and mode changes stay
+           manual unless you opt in. If the helm goes stale, the bridge
+           stops the vehicle. Validated on BlueBoat (ArduRover) hardware
+           and in Rover SITL. ArduCopter is validated in SITL only.
