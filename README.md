@@ -2,7 +2,7 @@
 
 MOOS-IvP manifest set for the MOOS External Interface (MEI) suite, for the
 moos-ivp.org software pages. The format follows *Overview of Manifests*
-(M. Benjamin, MIT, 2018), included here as `memo_manifest.pdf`.
+(M. Benjamin, MIT, 2018), online at https://oceanai.mit.edu/moos-ivp/pmwiki/pmwiki.php?n=Memo.Manifests.
 
 ## Layout
 
