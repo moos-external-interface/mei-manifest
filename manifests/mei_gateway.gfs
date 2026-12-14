@@ -9,6 +9,7 @@ org      = MIT Marine Autonomy Lab, MIT AUV Lab
 distro   = moos-ivp-gateway
 download = https://github.com/moos-external-interface/moos-ivp-gateway
 license  = Contact MIT TLO (tlo@mit.edu)
+tlo_ref  = MIT Case No. 27027 "MEI: Gateway" by Michael DeFilippo
 synopsis = MEI: Gateway shares MOOS variables with ROS 2 and other
            non-MOOS programs over TCP using Protocol Buffers. It holds
            iMOOSGateway, iMOOSClient, and Python and C++ client libraries

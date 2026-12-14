@@ -13,6 +13,7 @@ doc_url  = https://github.com/moos-external-interface/moos-ivp-agent/tree/main/s
 distro   = moos-ivp-agent
 download = https://github.com/moos-external-interface/moos-ivp-agent
 license  = Contact MIT TLO (tlo@mit.edu)
+tlo_ref  = MIT Case No. 27703 "MEI: AI Agent" by Michael DeFilippo
 depends  = agent_core, pymoos2, PyYAML
 synopsis = pAgent's alert rules (for example "helm not driving while
            deployed" or "navigation stale") run every Iterate() with no

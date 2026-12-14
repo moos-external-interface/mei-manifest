@@ -13,6 +13,7 @@ doc_url  = https://github.com/moos-external-interface/moos-ivp-mavlink/tree/main
 distro   = moos-ivp-mavlink
 download = https://github.com/moos-external-interface/moos-ivp-mavlink
 license  = Contact MIT TLO (tlo@mit.edu)
+tlo_ref  = MIT Case No. 27655 "MEI: MAVLink" by Michael DeFilippo
 depends  = lib_MOOS, lib_mbutil, lib_apputil, lib_geometry, MOOSGeodesy
 synopsis = iMavlinkBridge publishes autopilot telemetry as the standard
            NAV_* variables. It turns the helm's DESIRED_HEADING and

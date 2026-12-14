@@ -9,6 +9,7 @@ org      = MIT Marine Autonomy Lab, MIT AUV Lab
 distro   = moos-ivp-agent
 download = https://github.com/moos-external-interface/moos-ivp-agent
 license  = Contact MIT TLO (tlo@mit.edu)
+tlo_ref  = MIT Case No. 27703 "MEI: AI Agent" by Michael DeFilippo
 synopsis = MEI: Agent provides AI agents for MOOS-IvP. pAgent monitors
            vehicles through the MOOSDB and also runs with no model at
            all. c2agent helps a C2 operator command vehicles through

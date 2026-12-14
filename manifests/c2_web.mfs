@@ -13,6 +13,7 @@ doc_url  = https://github.com/moos-external-interface/moos-ivp-api/tree/main/cli
 distro   = moos-ivp-api
 download = https://github.com/moos-external-interface/moos-ivp-api
 license  = Contact MIT TLO (tlo@mit.edu)
+tlo_ref  = MIT Case No. 27657 "MEI: API" by Michael DeFilippo
 depends  = lib_c2_protobuf
 synopsis = A Python server and browser client that connects to one or
            more iC2Gateway instances. It shows vehicles on a map and

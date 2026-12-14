@@ -13,6 +13,7 @@ doc_url  = https://github.com/moos-external-interface/moos-ivp-api/tree/main/src
 distro   = moos-ivp-api
 download = https://github.com/moos-external-interface/moos-ivp-api
 license  = Contact MIT TLO (tlo@mit.edu)
+tlo_ref  = MIT Case No. 27657 "MEI: API" by Michael DeFilippo
 depends  = lib_MOOS, lib_mbutil, lib_apputil, lib_c2_protobuf, lib_c2_framing,
            lib_posix_comms, MOOSGeodesy
 synopsis = iC2Gateway sends capabilities, navigation state, health,

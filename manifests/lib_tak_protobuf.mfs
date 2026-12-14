@@ -12,5 +12,6 @@ borndate = 260430
 doc_url  = https://github.com/moos-external-interface/moos-ivp-tak
 distro   = moos-ivp-tak
 license  = Contact MIT TLO (tlo@mit.edu)
+tlo_ref  = MIT Case No. 27656 "MEI: Team Awareness Kit" by Michael DeFilippo
 synopsis = Generated C++ classes for the TAK protobuf messages that
            iTAKBridge sends and receives.

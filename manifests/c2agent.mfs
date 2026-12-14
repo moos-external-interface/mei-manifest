@@ -13,6 +13,7 @@ doc_url  = https://github.com/moos-external-interface/moos-ivp-agent/tree/main/c
 distro   = moos-ivp-agent
 download = https://github.com/moos-external-interface/moos-ivp-agent
 license  = Contact MIT TLO (tlo@mit.edu)
+tlo_ref  = MIT Case No. 27703 "MEI: AI Agent" by Michael DeFilippo
 depends  = agent_core, lib_c2_protobuf, PyYAML
 synopsis = c2agent watches each vehicle's iC2Gateway as an observer. As
            an observer it cannot command and does not affect lost-link.
