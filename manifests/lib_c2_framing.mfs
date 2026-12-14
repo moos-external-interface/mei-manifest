@@ -12,5 +12,6 @@ borndate = 260923
 doc_url  = https://github.com/moos-external-interface/moos-ivp-api
 distro   = moos-ivp-api
 license  = Contact MIT TLO (tlo@mit.edu)
+tlo_ref  = MIT Case No. 27657 "MEI: API" by Michael DeFilippo
 synopsis = Splits the TCP byte stream into whole protobuf messages and
            adds length prefixes to outgoing messages.

@@ -12,6 +12,7 @@ borndate = 261123
 doc_url  = https://github.com/moos-external-interface/moos-ivp-agent
 distro   = moos-ivp-agent
 license  = Contact MIT TLO (tlo@mit.edu)
+tlo_ref  = MIT Case No. 27703 "MEI: AI Agent" by Michael DeFilippo
 synopsis = Provider-neutral agent loop used by pAgent and c2agent. Supports
            Anthropic, OpenAI-compatible and Ollama providers, and keeps
            an audit log.

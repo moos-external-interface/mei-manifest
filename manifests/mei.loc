@@ -2,7 +2,7 @@
 // plus .proto line counts; c2_web browser JavaScript is not counted.
 module=iMOOSGateway, loc=579, foc=5, wkyrs=0.11
 module=iMOOSClient, loc=542, foc=5, wkyrs=0.11
-module=lib_gateway_protobuf, loc=27, foc=1, wkyrs=0.00
+module=lib_gateway_protobuf, loc=27, foc=1, wkyrs=0.005
 module=gateway_clients, loc=460, foc=9, wkyrs=0.09
 module=iMavlinkBridge, loc=1569, foc=6, wkyrs=0.32
 module=iC2Gateway, loc=8810, foc=38, wkyrs=1.96

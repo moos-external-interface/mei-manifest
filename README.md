@@ -38,6 +38,10 @@ manifest_test *.mfs *.gfs *.loc ~/moos-ivp/manifests/*.mfs --all \
 
 - `borndate` (YYMMDD) is the date of the module's first commit.
 - `depends` follows each module's CMake link line.
+- `tlo_ref` names the MIT TLO case for the module's package: Gateway 27027,
+  MAVLink 27655, Team Awareness Kit 27656, API 27657, AI Agent 27703.
+  MEI: DDS, lib_posix_comms and lib_gateway_tcp have none yet. Needs a
+  MOOS-IvP `manifest_test` from 2026-12-13 or later, which accepts the key.
 - `mei.loc` totals every language with `sloccount`, plus `.proto` lines,
   which sloccount skips. The web C2's browser JavaScript is not counted.
   Rerun it after large changes.

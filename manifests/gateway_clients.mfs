@@ -13,6 +13,7 @@ doc_url  = https://github.com/moos-external-interface/gateway_clients
 distro   = gateway_clients
 download = https://github.com/moos-external-interface/gateway_clients
 license  = Contact MIT TLO (tlo@mit.edu)
+tlo_ref  = MIT Case No. 27027 "MEI: Gateway" by Michael DeFilippo
 depends  = lib_gateway_protobuf
 synopsis = Lets Python and C++ programs that are not ROS 2 read and write
            MOOS variables through iMOOSGateway. Includes reference

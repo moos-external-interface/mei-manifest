@@ -9,6 +9,7 @@ org      = MIT Marine Autonomy Lab, MIT AUV Lab
 distro   = moos-ivp-mavlink
 download = https://github.com/moos-external-interface/moos-ivp-mavlink
 license  = Contact MIT TLO (tlo@mit.edu)
+tlo_ref  = MIT Case No. 27655 "MEI: MAVLink" by Michael DeFilippo
 synopsis = MEI: MAVLink makes MOOS-IvP the backseat driver for any
            MAVLink autopilot (ArduPilot, PX4). The autopilot keeps
            low-level stabilization and navigation authority.
