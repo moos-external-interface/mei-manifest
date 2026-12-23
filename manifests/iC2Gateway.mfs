@@ -9,6 +9,7 @@ org      = MIT Marine Autonomy Lab, MIT AUV Lab
 group    = MEI API, MOOS External Interface
 thumb    = C2 interface for a MOOS vehicle: telemetry out, allowlisted commands in, over TCP/protobuf.
 borndate = 260923
+mod_date = 261218
 doc_url  = https://github.com/moos-external-interface/moos-ivp-api/tree/main/src/iC2Gateway
 distro   = moos-ivp-api
 download = https://github.com/moos-external-interface/moos-ivp-api

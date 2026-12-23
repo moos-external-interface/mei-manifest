@@ -9,6 +9,7 @@ org      = MIT Marine Autonomy Lab, MIT AUV Lab
 group    = MEI Gateway, MOOS External Interface
 thumb    = TCP server that shares MOOS variables with external clients using Protocol Buffers.
 borndate = 221129
+mod_date = 261223
 doc_url  = https://github.com/moos-external-interface/moos-ivp-gateway
 distro   = moos-ivp-gateway
 download = https://github.com/moos-external-interface/moos-ivp-gateway

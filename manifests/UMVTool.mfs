@@ -7,8 +7,9 @@ author   = Michael DeFilippo
 contact  = mikedef@mit.edu
 org      = MIT Marine Autonomy Lab, MIT AUV Lab
 group    = MEI TAK, MOOS External Interface
-thumb    = ATAK plugin that shows MOOS vehicle health and sends deploy and stop commands.
+thumb    = ATAK plugin to monitor and command MOOS vehicles: health, joysticks, plans, formations.
 borndate = 260731
+mod_date = 261223
 doc_url  = https://github.com/moos-external-interface/atak-plugins/tree/main/UMVTool
 distro   = atak-plugins
 download = https://github.com/moos-external-interface/atak-plugins
@@ -17,4 +18,10 @@ tlo_ref  = MIT Case No. 27656 "MEI: Team Awareness Kit" by Michael DeFilippo
 depends  = ATAK-CIV-SDK
 synopsis = An optional plugin for ATAK. It shows each vehicle's health
            and sends deploy and stop commands to iTAKBridge from inside
-           ATAK. Built against the ATAK-CIV 5.5.1.8 SDK.
+           ATAK, with rate and heading joysticks. With a vehicle whose
+           iTAKBridge runs through iC2Gateway (2.0) it adds the control
+           lease, Pause/Resume, Return, All-stop, Send to UMV from ATAK
+           points, routes and shapes, surveys, keep-outs and threats,
+           escort, onboard plans with a fence, and formations; buttons
+           follow what the vehicle reports it supports. Built against
+           the ATAK-CIV 5.5.1.8 SDK.

@@ -13,5 +13,8 @@ tlo_ref  = MIT Case No. 27656 "MEI: Team Awareness Kit" by Michael DeFilippo
 synopsis = MEI: TAK puts MOOS vehicles on a TAK map (ATAK, WebTAK) and
            accepts waypoints and routes from TAK users. Includes the
            vehicle-side iTAKBridge and the optional UMVTool ATAK plugin.
+           Release 2.0 (moos-ivp-tak 2.0.0, UMVTool 2.0.0) adds command
+           through iC2Gateway, so TAK and the web C2 share one command
+           path and one control lease per vehicle.
 group    = MEI TAK, MOOS External Interface
 doc_url  = https://github.com/moos-external-interface/moos-ivp-tak

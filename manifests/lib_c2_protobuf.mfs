@@ -6,13 +6,14 @@ type     = Library
 author   = Michael DeFilippo
 contact  = mikedef@mit.edu
 org      = MIT Marine Autonomy Lab, MIT AUV Lab
-group    = MEI API, MOOS External Interface
+group    = MEI API, MEI TAK, MOOS External Interface
 thumb    = Protocol Buffer wire contract (c2gateway.v1.Envelope) for MEI: API.
 borndate = 260923
+mod_date = 261223
 doc_url  = https://github.com/moos-external-interface/moos-ivp-api
 distro   = moos-ivp-api
 license  = Contact MIT TLO (tlo@mit.edu)
 tlo_ref  = MIT Case No. 27657 "MEI: API" by Michael DeFilippo
 synopsis = Generated C++ classes from c2_gateway.proto. This is the wire
            contract between iC2Gateway and every C2 client, including
-           MEI: Agent's c2agent.
+           MEI: Agent's c2agent and MEI: TAK's iTAKBridge (gateway mode).

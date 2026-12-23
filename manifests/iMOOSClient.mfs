@@ -9,6 +9,7 @@ org      = MIT Marine Autonomy Lab, MIT AUV Lab
 group    = MEI Gateway, MOOS External Interface
 thumb    = TCP client that connects a vehicle's MOOSDB out to a central Gateway server.
 borndate = 250319
+mod_date = 261223
 doc_url  = https://github.com/moos-external-interface/moos-ivp-gateway
 distro   = moos-ivp-gateway
 download = https://github.com/moos-external-interface/moos-ivp-gateway
